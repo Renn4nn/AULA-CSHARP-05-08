@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Matrix2x3Transposta/1.0.0": {
+        "runtime": {
+          "Matrix2x3Transposta.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Matrix2x3Transposta/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

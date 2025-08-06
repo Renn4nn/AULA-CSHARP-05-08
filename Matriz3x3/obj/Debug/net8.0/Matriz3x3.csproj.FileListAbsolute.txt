@@ -1,0 +1,14 @@
+C:\Users\Renan\Documents\AULA-CSHARP\Matriz3x3\obj\Debug\net8.0\Matriz3x3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Renan\Documents\AULA-CSHARP\Matriz3x3\obj\Debug\net8.0\Matriz3x3.AssemblyInfoInputs.cache
+C:\Users\Renan\Documents\AULA-CSHARP\Matriz3x3\obj\Debug\net8.0\Matriz3x3.AssemblyInfo.cs
+C:\Users\Renan\Documents\AULA-CSHARP\Matriz3x3\obj\Debug\net8.0\Matriz3x3.csproj.CoreCompileInputs.cache
+C:\Users\Renan\Documents\AULA-CSHARP\Matriz3x3\bin\Debug\net8.0\Matriz3x3.exe
+C:\Users\Renan\Documents\AULA-CSHARP\Matriz3x3\bin\Debug\net8.0\Matriz3x3.deps.json
+C:\Users\Renan\Documents\AULA-CSHARP\Matriz3x3\bin\Debug\net8.0\Matriz3x3.runtimeconfig.json
+C:\Users\Renan\Documents\AULA-CSHARP\Matriz3x3\bin\Debug\net8.0\Matriz3x3.dll
+C:\Users\Renan\Documents\AULA-CSHARP\Matriz3x3\bin\Debug\net8.0\Matriz3x3.pdb
+C:\Users\Renan\Documents\AULA-CSHARP\Matriz3x3\obj\Debug\net8.0\Matriz3x3.dll
+C:\Users\Renan\Documents\AULA-CSHARP\Matriz3x3\obj\Debug\net8.0\refint\Matriz3x3.dll
+C:\Users\Renan\Documents\AULA-CSHARP\Matriz3x3\obj\Debug\net8.0\Matriz3x3.pdb
+C:\Users\Renan\Documents\AULA-CSHARP\Matriz3x3\obj\Debug\net8.0\Matriz3x3.genruntimeconfig.cache
+C:\Users\Renan\Documents\AULA-CSHARP\Matriz3x3\obj\Debug\net8.0\ref\Matriz3x3.dll

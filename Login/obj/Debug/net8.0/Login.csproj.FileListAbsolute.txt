@@ -1,0 +1,14 @@
+C:\Users\Renan\Documents\AULA-CSHARP\Login\bin\Debug\net8.0\Login.exe
+C:\Users\Renan\Documents\AULA-CSHARP\Login\bin\Debug\net8.0\Login.deps.json
+C:\Users\Renan\Documents\AULA-CSHARP\Login\bin\Debug\net8.0\Login.runtimeconfig.json
+C:\Users\Renan\Documents\AULA-CSHARP\Login\bin\Debug\net8.0\Login.dll
+C:\Users\Renan\Documents\AULA-CSHARP\Login\bin\Debug\net8.0\Login.pdb
+C:\Users\Renan\Documents\AULA-CSHARP\Login\obj\Debug\net8.0\Login.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Renan\Documents\AULA-CSHARP\Login\obj\Debug\net8.0\Login.AssemblyInfoInputs.cache
+C:\Users\Renan\Documents\AULA-CSHARP\Login\obj\Debug\net8.0\Login.AssemblyInfo.cs
+C:\Users\Renan\Documents\AULA-CSHARP\Login\obj\Debug\net8.0\Login.csproj.CoreCompileInputs.cache
+C:\Users\Renan\Documents\AULA-CSHARP\Login\obj\Debug\net8.0\Login.dll
+C:\Users\Renan\Documents\AULA-CSHARP\Login\obj\Debug\net8.0\refint\Login.dll
+C:\Users\Renan\Documents\AULA-CSHARP\Login\obj\Debug\net8.0\Login.pdb
+C:\Users\Renan\Documents\AULA-CSHARP\Login\obj\Debug\net8.0\Login.genruntimeconfig.cache
+C:\Users\Renan\Documents\AULA-CSHARP\Login\obj\Debug\net8.0\ref\Login.dll

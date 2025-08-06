@@ -1,0 +1,14 @@
+C:\Users\Renan\Documents\AULA-CSHARP\MaiorOuMenor\bin\Debug\net8.0\MaiorOuMenor.exe
+C:\Users\Renan\Documents\AULA-CSHARP\MaiorOuMenor\bin\Debug\net8.0\MaiorOuMenor.deps.json
+C:\Users\Renan\Documents\AULA-CSHARP\MaiorOuMenor\bin\Debug\net8.0\MaiorOuMenor.runtimeconfig.json
+C:\Users\Renan\Documents\AULA-CSHARP\MaiorOuMenor\bin\Debug\net8.0\MaiorOuMenor.dll
+C:\Users\Renan\Documents\AULA-CSHARP\MaiorOuMenor\bin\Debug\net8.0\MaiorOuMenor.pdb
+C:\Users\Renan\Documents\AULA-CSHARP\MaiorOuMenor\obj\Debug\net8.0\MaiorOuMenor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Renan\Documents\AULA-CSHARP\MaiorOuMenor\obj\Debug\net8.0\MaiorOuMenor.AssemblyInfoInputs.cache
+C:\Users\Renan\Documents\AULA-CSHARP\MaiorOuMenor\obj\Debug\net8.0\MaiorOuMenor.AssemblyInfo.cs
+C:\Users\Renan\Documents\AULA-CSHARP\MaiorOuMenor\obj\Debug\net8.0\MaiorOuMenor.csproj.CoreCompileInputs.cache
+C:\Users\Renan\Documents\AULA-CSHARP\MaiorOuMenor\obj\Debug\net8.0\MaiorOuMenor.dll
+C:\Users\Renan\Documents\AULA-CSHARP\MaiorOuMenor\obj\Debug\net8.0\refint\MaiorOuMenor.dll
+C:\Users\Renan\Documents\AULA-CSHARP\MaiorOuMenor\obj\Debug\net8.0\MaiorOuMenor.pdb
+C:\Users\Renan\Documents\AULA-CSHARP\MaiorOuMenor\obj\Debug\net8.0\MaiorOuMenor.genruntimeconfig.cache
+C:\Users\Renan\Documents\AULA-CSHARP\MaiorOuMenor\obj\Debug\net8.0\ref\MaiorOuMenor.dll

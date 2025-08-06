@@ -1,0 +1,14 @@
+C:\Users\Renan\Documents\AULA-CSHARP\ClassificacaoNota\bin\Debug\net8.0\ClassificacaoNota.exe
+C:\Users\Renan\Documents\AULA-CSHARP\ClassificacaoNota\bin\Debug\net8.0\ClassificacaoNota.deps.json
+C:\Users\Renan\Documents\AULA-CSHARP\ClassificacaoNota\bin\Debug\net8.0\ClassificacaoNota.runtimeconfig.json
+C:\Users\Renan\Documents\AULA-CSHARP\ClassificacaoNota\bin\Debug\net8.0\ClassificacaoNota.dll
+C:\Users\Renan\Documents\AULA-CSHARP\ClassificacaoNota\bin\Debug\net8.0\ClassificacaoNota.pdb
+C:\Users\Renan\Documents\AULA-CSHARP\ClassificacaoNota\obj\Debug\net8.0\ClassificacaoNota.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Renan\Documents\AULA-CSHARP\ClassificacaoNota\obj\Debug\net8.0\ClassificacaoNota.AssemblyInfoInputs.cache
+C:\Users\Renan\Documents\AULA-CSHARP\ClassificacaoNota\obj\Debug\net8.0\ClassificacaoNota.AssemblyInfo.cs
+C:\Users\Renan\Documents\AULA-CSHARP\ClassificacaoNota\obj\Debug\net8.0\ClassificacaoNota.csproj.CoreCompileInputs.cache
+C:\Users\Renan\Documents\AULA-CSHARP\ClassificacaoNota\obj\Debug\net8.0\ClassificacaoNota.dll
+C:\Users\Renan\Documents\AULA-CSHARP\ClassificacaoNota\obj\Debug\net8.0\refint\ClassificacaoNota.dll
+C:\Users\Renan\Documents\AULA-CSHARP\ClassificacaoNota\obj\Debug\net8.0\ClassificacaoNota.pdb
+C:\Users\Renan\Documents\AULA-CSHARP\ClassificacaoNota\obj\Debug\net8.0\ClassificacaoNota.genruntimeconfig.cache
+C:\Users\Renan\Documents\AULA-CSHARP\ClassificacaoNota\obj\Debug\net8.0\ref\ClassificacaoNota.dll

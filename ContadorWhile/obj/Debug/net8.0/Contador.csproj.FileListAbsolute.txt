@@ -1,0 +1,14 @@
+C:\Users\Renan\Documents\AULA-CSHARP\ContadorWhile\bin\Debug\net8.0\Contador.exe
+C:\Users\Renan\Documents\AULA-CSHARP\ContadorWhile\bin\Debug\net8.0\Contador.deps.json
+C:\Users\Renan\Documents\AULA-CSHARP\ContadorWhile\bin\Debug\net8.0\Contador.runtimeconfig.json
+C:\Users\Renan\Documents\AULA-CSHARP\ContadorWhile\bin\Debug\net8.0\Contador.dll
+C:\Users\Renan\Documents\AULA-CSHARP\ContadorWhile\bin\Debug\net8.0\Contador.pdb
+C:\Users\Renan\Documents\AULA-CSHARP\ContadorWhile\obj\Debug\net8.0\Contador.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Renan\Documents\AULA-CSHARP\ContadorWhile\obj\Debug\net8.0\Contador.AssemblyInfoInputs.cache
+C:\Users\Renan\Documents\AULA-CSHARP\ContadorWhile\obj\Debug\net8.0\Contador.AssemblyInfo.cs
+C:\Users\Renan\Documents\AULA-CSHARP\ContadorWhile\obj\Debug\net8.0\Contador.csproj.CoreCompileInputs.cache
+C:\Users\Renan\Documents\AULA-CSHARP\ContadorWhile\obj\Debug\net8.0\Contador.dll
+C:\Users\Renan\Documents\AULA-CSHARP\ContadorWhile\obj\Debug\net8.0\refint\Contador.dll
+C:\Users\Renan\Documents\AULA-CSHARP\ContadorWhile\obj\Debug\net8.0\Contador.pdb
+C:\Users\Renan\Documents\AULA-CSHARP\ContadorWhile\obj\Debug\net8.0\Contador.genruntimeconfig.cache
+C:\Users\Renan\Documents\AULA-CSHARP\ContadorWhile\obj\Debug\net8.0\ref\Contador.dll

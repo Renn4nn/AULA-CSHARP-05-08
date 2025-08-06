@@ -1,0 +1,14 @@
+C:\Users\Renan\Documents\AULA-CSHARP\Matrix2x3Transposta\bin\Debug\net8.0\Matrix2x3Transposta.exe
+C:\Users\Renan\Documents\AULA-CSHARP\Matrix2x3Transposta\bin\Debug\net8.0\Matrix2x3Transposta.deps.json
+C:\Users\Renan\Documents\AULA-CSHARP\Matrix2x3Transposta\bin\Debug\net8.0\Matrix2x3Transposta.runtimeconfig.json
+C:\Users\Renan\Documents\AULA-CSHARP\Matrix2x3Transposta\bin\Debug\net8.0\Matrix2x3Transposta.dll
+C:\Users\Renan\Documents\AULA-CSHARP\Matrix2x3Transposta\bin\Debug\net8.0\Matrix2x3Transposta.pdb
+C:\Users\Renan\Documents\AULA-CSHARP\Matrix2x3Transposta\obj\Debug\net8.0\Matrix2x3Transposta.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Renan\Documents\AULA-CSHARP\Matrix2x3Transposta\obj\Debug\net8.0\Matrix2x3Transposta.AssemblyInfoInputs.cache
+C:\Users\Renan\Documents\AULA-CSHARP\Matrix2x3Transposta\obj\Debug\net8.0\Matrix2x3Transposta.AssemblyInfo.cs
+C:\Users\Renan\Documents\AULA-CSHARP\Matrix2x3Transposta\obj\Debug\net8.0\Matrix2x3Transposta.csproj.CoreCompileInputs.cache
+C:\Users\Renan\Documents\AULA-CSHARP\Matrix2x3Transposta\obj\Debug\net8.0\Matrix2x3Transposta.dll
+C:\Users\Renan\Documents\AULA-CSHARP\Matrix2x3Transposta\obj\Debug\net8.0\refint\Matrix2x3Transposta.dll
+C:\Users\Renan\Documents\AULA-CSHARP\Matrix2x3Transposta\obj\Debug\net8.0\Matrix2x3Transposta.pdb
+C:\Users\Renan\Documents\AULA-CSHARP\Matrix2x3Transposta\obj\Debug\net8.0\Matrix2x3Transposta.genruntimeconfig.cache
+C:\Users\Renan\Documents\AULA-CSHARP\Matrix2x3Transposta\obj\Debug\net8.0\ref\Matrix2x3Transposta.dll

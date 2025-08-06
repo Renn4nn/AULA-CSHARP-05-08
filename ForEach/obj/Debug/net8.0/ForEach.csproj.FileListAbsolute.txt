@@ -1,0 +1,14 @@
+C:\Users\Renan\Documents\AULA-CSHARP\ForEach\bin\Debug\net8.0\ForEach.exe
+C:\Users\Renan\Documents\AULA-CSHARP\ForEach\bin\Debug\net8.0\ForEach.deps.json
+C:\Users\Renan\Documents\AULA-CSHARP\ForEach\bin\Debug\net8.0\ForEach.runtimeconfig.json
+C:\Users\Renan\Documents\AULA-CSHARP\ForEach\bin\Debug\net8.0\ForEach.dll
+C:\Users\Renan\Documents\AULA-CSHARP\ForEach\bin\Debug\net8.0\ForEach.pdb
+C:\Users\Renan\Documents\AULA-CSHARP\ForEach\obj\Debug\net8.0\ForEach.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Renan\Documents\AULA-CSHARP\ForEach\obj\Debug\net8.0\ForEach.AssemblyInfoInputs.cache
+C:\Users\Renan\Documents\AULA-CSHARP\ForEach\obj\Debug\net8.0\ForEach.AssemblyInfo.cs
+C:\Users\Renan\Documents\AULA-CSHARP\ForEach\obj\Debug\net8.0\ForEach.csproj.CoreCompileInputs.cache
+C:\Users\Renan\Documents\AULA-CSHARP\ForEach\obj\Debug\net8.0\ForEach.dll
+C:\Users\Renan\Documents\AULA-CSHARP\ForEach\obj\Debug\net8.0\refint\ForEach.dll
+C:\Users\Renan\Documents\AULA-CSHARP\ForEach\obj\Debug\net8.0\ForEach.pdb
+C:\Users\Renan\Documents\AULA-CSHARP\ForEach\obj\Debug\net8.0\ForEach.genruntimeconfig.cache
+C:\Users\Renan\Documents\AULA-CSHARP\ForEach\obj\Debug\net8.0\ref\ForEach.dll

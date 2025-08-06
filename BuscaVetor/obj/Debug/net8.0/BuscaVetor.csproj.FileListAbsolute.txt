@@ -1,0 +1,14 @@
+C:\Users\Renan\Documents\AULA-CSHARP\BuscaVetor\bin\Debug\net8.0\BuscaVetor.exe
+C:\Users\Renan\Documents\AULA-CSHARP\BuscaVetor\bin\Debug\net8.0\BuscaVetor.deps.json
+C:\Users\Renan\Documents\AULA-CSHARP\BuscaVetor\bin\Debug\net8.0\BuscaVetor.runtimeconfig.json
+C:\Users\Renan\Documents\AULA-CSHARP\BuscaVetor\bin\Debug\net8.0\BuscaVetor.dll
+C:\Users\Renan\Documents\AULA-CSHARP\BuscaVetor\bin\Debug\net8.0\BuscaVetor.pdb
+C:\Users\Renan\Documents\AULA-CSHARP\BuscaVetor\obj\Debug\net8.0\BuscaVetor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Renan\Documents\AULA-CSHARP\BuscaVetor\obj\Debug\net8.0\BuscaVetor.AssemblyInfoInputs.cache
+C:\Users\Renan\Documents\AULA-CSHARP\BuscaVetor\obj\Debug\net8.0\BuscaVetor.AssemblyInfo.cs
+C:\Users\Renan\Documents\AULA-CSHARP\BuscaVetor\obj\Debug\net8.0\BuscaVetor.csproj.CoreCompileInputs.cache
+C:\Users\Renan\Documents\AULA-CSHARP\BuscaVetor\obj\Debug\net8.0\BuscaVetor.dll
+C:\Users\Renan\Documents\AULA-CSHARP\BuscaVetor\obj\Debug\net8.0\refint\BuscaVetor.dll
+C:\Users\Renan\Documents\AULA-CSHARP\BuscaVetor\obj\Debug\net8.0\BuscaVetor.pdb
+C:\Users\Renan\Documents\AULA-CSHARP\BuscaVetor\obj\Debug\net8.0\BuscaVetor.genruntimeconfig.cache
+C:\Users\Renan\Documents\AULA-CSHARP\BuscaVetor\obj\Debug\net8.0\ref\BuscaVetor.dll

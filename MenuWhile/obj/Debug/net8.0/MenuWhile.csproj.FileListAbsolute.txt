@@ -1,0 +1,14 @@
+C:\Users\Renan\Documents\AULA-CSHARP\MenuWhile\bin\Debug\net8.0\MenuWhile.exe
+C:\Users\Renan\Documents\AULA-CSHARP\MenuWhile\bin\Debug\net8.0\MenuWhile.deps.json
+C:\Users\Renan\Documents\AULA-CSHARP\MenuWhile\bin\Debug\net8.0\MenuWhile.runtimeconfig.json
+C:\Users\Renan\Documents\AULA-CSHARP\MenuWhile\bin\Debug\net8.0\MenuWhile.dll
+C:\Users\Renan\Documents\AULA-CSHARP\MenuWhile\bin\Debug\net8.0\MenuWhile.pdb
+C:\Users\Renan\Documents\AULA-CSHARP\MenuWhile\obj\Debug\net8.0\MenuWhile.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Renan\Documents\AULA-CSHARP\MenuWhile\obj\Debug\net8.0\MenuWhile.AssemblyInfoInputs.cache
+C:\Users\Renan\Documents\AULA-CSHARP\MenuWhile\obj\Debug\net8.0\MenuWhile.AssemblyInfo.cs
+C:\Users\Renan\Documents\AULA-CSHARP\MenuWhile\obj\Debug\net8.0\MenuWhile.csproj.CoreCompileInputs.cache
+C:\Users\Renan\Documents\AULA-CSHARP\MenuWhile\obj\Debug\net8.0\MenuWhile.dll
+C:\Users\Renan\Documents\AULA-CSHARP\MenuWhile\obj\Debug\net8.0\refint\MenuWhile.dll
+C:\Users\Renan\Documents\AULA-CSHARP\MenuWhile\obj\Debug\net8.0\MenuWhile.pdb
+C:\Users\Renan\Documents\AULA-CSHARP\MenuWhile\obj\Debug\net8.0\MenuWhile.genruntimeconfig.cache
+C:\Users\Renan\Documents\AULA-CSHARP\MenuWhile\obj\Debug\net8.0\ref\MenuWhile.dll

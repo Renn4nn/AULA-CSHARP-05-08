@@ -1,0 +1,14 @@
+C:\Users\Renan\Documents\AULA-CSHARP\IntervaloValores\bin\Debug\net8.0\IntervaloValores.exe
+C:\Users\Renan\Documents\AULA-CSHARP\IntervaloValores\bin\Debug\net8.0\IntervaloValores.deps.json
+C:\Users\Renan\Documents\AULA-CSHARP\IntervaloValores\bin\Debug\net8.0\IntervaloValores.runtimeconfig.json
+C:\Users\Renan\Documents\AULA-CSHARP\IntervaloValores\bin\Debug\net8.0\IntervaloValores.dll
+C:\Users\Renan\Documents\AULA-CSHARP\IntervaloValores\bin\Debug\net8.0\IntervaloValores.pdb
+C:\Users\Renan\Documents\AULA-CSHARP\IntervaloValores\obj\Debug\net8.0\IntervaloValores.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Renan\Documents\AULA-CSHARP\IntervaloValores\obj\Debug\net8.0\IntervaloValores.AssemblyInfoInputs.cache
+C:\Users\Renan\Documents\AULA-CSHARP\IntervaloValores\obj\Debug\net8.0\IntervaloValores.AssemblyInfo.cs
+C:\Users\Renan\Documents\AULA-CSHARP\IntervaloValores\obj\Debug\net8.0\IntervaloValores.csproj.CoreCompileInputs.cache
+C:\Users\Renan\Documents\AULA-CSHARP\IntervaloValores\obj\Debug\net8.0\IntervaloValores.dll
+C:\Users\Renan\Documents\AULA-CSHARP\IntervaloValores\obj\Debug\net8.0\refint\IntervaloValores.dll
+C:\Users\Renan\Documents\AULA-CSHARP\IntervaloValores\obj\Debug\net8.0\IntervaloValores.pdb
+C:\Users\Renan\Documents\AULA-CSHARP\IntervaloValores\obj\Debug\net8.0\IntervaloValores.genruntimeconfig.cache
+C:\Users\Renan\Documents\AULA-CSHARP\IntervaloValores\obj\Debug\net8.0\ref\IntervaloValores.dll
